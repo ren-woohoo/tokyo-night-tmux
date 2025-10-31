@@ -65,8 +65,8 @@ case $SELECTED_THEME in
     ["red"]="#c34043"
     ["white"]="#c8c093"
     ["yellow"]="#c0a36e"
-
-    ["bblack"]="#727169"
+    ["orange"]="#ffa066"
+    ["bblack"]="#363646"
     ["bblue"]="#7fb4ca"
     ["bcyan"]="#7aa89f"
     ["bgreen"]="#98bb6c"
@@ -87,5 +87,6 @@ THEME['ghgreen']="#76946a"
 THEME['ghmagenta']="#957fb8"
 THEME['ghred']="#c34043"
 THEME['ghyellow']="#c0a36e"
+THEME['ghorange']="#ffa066"
 
 RESET="#[fg=${THEME[foreground]},bg=${THEME[background]},nobold,noitalics,nounderscore,nodim]"

@@ -14,4 +14,4 @@ source $CURRENT_DIR/themes.sh
 hostname=$(hostnamectl hostname)
 ACCENT_COLOR="${THEME[black]}"
 
-echo "#[nodim,fg=$ACCENT_COLOR]@${hostname}"
+echo "#[nodim,fg=${THEME[yellow]}]@${hostname}"

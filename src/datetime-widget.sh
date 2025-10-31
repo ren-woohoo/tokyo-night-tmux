@@ -50,7 +50,7 @@ fi
 
 separator=""
 if [[ $date_string && $time_string ]]; then
-  separator="❬ "
+  separator=" "
 fi
 
-echo "$RESET#[fg=${THEME[foreground]},bg=${THEME[bblack]}]$date_string $separator$time_string"
+echo "$RESET#[fg=default,bg=${THEME[bblack]}]$date_string $separator$time_string"
