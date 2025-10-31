@@ -55,25 +55,25 @@ case $SELECTED_THEME in
 *)
   # Default to night theme
   declare -A THEME=(
-    ["background"]="#1A1B26"
-    ["foreground"]="#a9b1d6"
-    ["black"]="#414868"
-    ["blue"]="#7aa2f7"
-    ["cyan"]="#7dcfff"
-    ["green"]="#73daca"
-    ["magenta"]="#bb9af7"
-    ["red"]="#f7768e"
-    ["white"]="#c0caf5"
-    ["yellow"]="#e0af68"
+    ["background"]="#1f1f28"
+    ["foreground"]="#dcd7ba"
+    ["black"]="#16161d"
+    ["blue"]="#7e9cd8"
+    ["cyan"]="#6a9589"
+    ["green"]="#76946a"
+    ["magenta"]="#957fb8"
+    ["red"]="#c34043"
+    ["white"]="#c8c093"
+    ["yellow"]="#c0a36e"
 
-    ["bblack"]="#2A2F41"
-    ["bblue"]="#7aa2f7"
-    ["bcyan"]="#7dcfff"
-    ["bgreen"]="#41a6b5"
-    ["bmagenta"]="#bb9af7"
-    ["bred"]="#ff9e64"
-    ["bwhite"]="#787c99"
-    ["byellow"]="#e0af68"
+    ["bblack"]="#727169"
+    ["bblue"]="#7fb4ca"
+    ["bcyan"]="#7aa89f"
+    ["bgreen"]="#98bb6c"
+    ["bmagenta"]="#938aa9"
+    ["bred"]="#e82424"
+    ["bwhite"]="#dcd7ba"
+    ["byellow"]="#e6c384"
   )
   ;;
 esac
@@ -83,9 +83,9 @@ if [ "${TRANSPARENT_THEME}" == 1 ]; then
   THEME["background"]="default"
 fi
 
-THEME['ghgreen']="#3fb950"
-THEME['ghmagenta']="#A371F7"
-THEME['ghred']="#d73a4a"
-THEME['ghyellow']="#d29922"
+THEME['ghgreen']="#76946a"
+THEME['ghmagenta']="#957fb8"
+THEME['ghred']="#c34043"
+THEME['ghyellow']="#c0a36e"
 
 RESET="#[fg=${THEME[foreground]},bg=${THEME[background]},nobold,noitalics,nounderscore,nodim]"
